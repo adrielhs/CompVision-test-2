@@ -1,0 +1,14 @@
+# ── Visão computacional core ──────────────────────────────────────────────────
+opencv-contrib-python>=4.8.0
+ultralytics>=8.0.0
+mediapipe>=0.10.0
+
+# ── Emoções (PyTorch puro — sem TensorFlow, compatível com Python 3.14) ───────
+# torch e torchvision já são instalados pelo ultralytics acima
+torchvision>=0.15.0
+
+# ── Janela de exibição ────────────────────────────────────────────────────────
+pygame>=2.5.0
+
+# ── Utilitários ───────────────────────────────────────────────────────────────
+numpy>=1.24.0
